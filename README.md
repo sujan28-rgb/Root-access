@@ -1,3 +1,9 @@
+![Sentinel Evidence](repo-cover.svg)
+
+This repository holds the design brief. For the working team project, visit the [Sentinel Evidence implementation](https://github.com/sujan28-rgb/hacktoberfest-hack-day-coimbatore-x-init-club-and-idea-club).
+
+---
+
 # Sentinel Evidence
 
 ## 1. Project Purpose
